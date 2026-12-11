@@ -1,0 +1,23 @@
+LOSS  vs brawler seed 2654435761 side 0  hill_locked t=4601  dealt   0 taken   0  refused 0
+LOSS  vs brawler seed 2654435761 side 1  hill_locked t=4561  dealt  12 taken 123  refused 0
+LOSS  vs brawler seed 1013904226 side 0  hill_locked t=4561  dealt 166 taken 172  refused 0
+LOSS  vs brawler seed 1013904226 side 1  hill_locked t=4481  dealt  71 taken 164  refused 0
+LOSS  vs holder  seed 2654435761 side 0  hill_locked t=4641  dealt   0 taken   0  refused 0
+LOSS  vs holder  seed 2654435761 side 1  hill_locked t=4641  dealt  65 taken  80  refused 0
+LOSS  vs holder  seed 1013904226 side 0  hill_locked t=4481  dealt   7 taken 194  refused 0
+LOSS  vs holder  seed 1013904226 side 1  hill_locked t=4161  dealt  39 taken 363  refused 0
+LOSS  vs hunter  seed 2654435761 side 0  hill_locked t=4768  dealt 299 taken 416  refused 803
+WIN   vs hunter  seed 2654435761 side 1  eliminated t=2074  dealt 393 taken 451  refused 0
+LOSS  vs hunter  seed 1013904226 side 0  hill_locked t=4647  dealt 396 taken 253  refused 1
+WIN   vs hunter  seed 1013904226 side 1  eliminated t=1431  dealt 443 taken 279  refused 0
+
+=== summary ===
+games 12  W-L-D 2-10-0  win rate 16.7%  (221 ms/game)
+  vs brawler  0-4-0
+  vs holder   0-4-0
+  vs hunter   2-2-0
+damage dealt/taken per game 158/208   refused orders per game 67.0   tick errors 0 in 0/12 games   matches aborted 0
+hint: many refused orders — check lastRefused in the observation (firing while reloading? moving during startup? diving onto a shoal?)
+draft: mbt + mbt + scout + scout (your draft())
+buildings: your hulls were blocked by a building or a corner on 18.5% of their ticks (25262 of 136208)
+rules s3.0.0 (families nature 2, city 2, bridge 1) · local-test 1.2 · the ladder uses the same engine.

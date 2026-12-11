@@ -1,0 +1,8 @@
+arena-sim.mjs
+local-test.mjs
+starter.js
+replays/
+.env*
+*.key
+account.json
+.DS_Store

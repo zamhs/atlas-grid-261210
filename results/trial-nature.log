@@ -1,0 +1,41 @@
+WIN   vs brawler seed 2027808452 side 0  eliminated t=2320  dealt 517 taken 477  refused 0
+LOSS  vs brawler seed 2027808452 side 1  eliminated t=2290  dealt 450 taken 529  refused 0
+WIN   vs brawler seed 1401181143 side 0  eliminated t=1755  dealt 449 taken 404  refused 0
+WIN   vs brawler seed 1401181143 side 1  eliminated t=1300  dealt 512 taken 270  refused 0
+LOSS  vs brawler seed 4055616904 side 0  eliminated t=1763  dealt 271 taken 507  refused 0
+WIN   vs brawler seed 4055616904 side 1  eliminated t= 985  dealt 512 taken 231  refused 0
+WIN   vs brawler seed  774553834 side 0  eliminated t=1335  dealt 478 taken 332  refused 0
+WIN   vs brawler seed  774553834 side 1  eliminated t=1275  dealt 493 taken 295  refused 0
+WIN   vs brawler seed  147926525 side 0  eliminated t=1405  dealt 490 taken 339  refused 0
+WIN   vs brawler seed  147926525 side 1  eliminated t=1435  dealt 541 taken 360  refused 0
+WIN   vs holder  seed 2027808452 side 0  eliminated t=2939  dealt 428 taken 438  refused 0
+WIN   vs holder  seed 2027808452 side 1  eliminated t=2534  dealt 477 taken 414  refused 0
+WIN   vs holder  seed 1401181143 side 0  eliminated t=2327  dealt 492 taken 319  refused 0
+WIN   vs holder  seed 1401181143 side 1  eliminated t=2157  dealt 468 taken 363  refused 0
+LOSS  vs holder  seed 4055616904 side 0  eliminated t=2022  dealt 237 taken 489  refused 0
+WIN   vs holder  seed 4055616904 side 1  eliminated t=1531  dealt 450 taken 162  refused 0
+WIN   vs holder  seed  774553834 side 0  eliminated t=2818  dealt 452 taken 389  refused 0
+WIN   vs holder  seed  774553834 side 1  eliminated t=1782  dealt 504 taken 210  refused 0
+WIN   vs holder  seed  147926525 side 0  eliminated t=1654  dealt 421 taken 331  refused 0
+WIN   vs holder  seed  147926525 side 1  eliminated t=1913  dealt 459 taken 305  refused 0
+WIN   vs hunter  seed 2027808452 side 0  hill_locked t=4800  dealt 132 taken 460  refused 0
+WIN   vs hunter  seed 2027808452 side 1  hill_locked t=4176  dealt 361 taken 467  refused 0
+LOSS  vs hunter  seed 1401181143 side 0  eliminated t=1425  dealt 182 taken 496  refused 0
+WIN   vs hunter  seed 1401181143 side 1  eliminated t=1766  dealt 422 taken 530  refused 0
+LOSS  vs hunter  seed 4055616904 side 0  eliminated t=1628  dealt 145 taken 533  refused 0
+WIN   vs hunter  seed 4055616904 side 1  eliminated t=1587  dealt 430 taken 273  refused 0
+WIN   vs hunter  seed  774553834 side 0  eliminated t=1471  dealt 436 taken 375  refused 0
+LOSS  vs hunter  seed  774553834 side 1  eliminated t=1524  dealt 207 taken 485  refused 0
+LOSS  vs hunter  seed  147926525 side 0  eliminated t=1384  dealt  81 taken 547  refused 0
+LOSS  vs hunter  seed  147926525 side 1  eliminated t=1466  dealt 304 taken 481  refused 0
+
+=== summary ===
+games 30  W-L-D 22-8-0  win rate 73.3%  (565 ms/game)
+  vs brawler  8-2-0
+  vs holder   9-1-0
+  vs hunter   5-5-0
+damage dealt/taken per game 393/394   refused orders per game 0.0   tick errors 0 in 0/30 games   matches aborted 0
+replays verified 30/30
+draft: apc + apc + mbt + scout (your draft())
+buildings: your hulls were blocked by a building or a corner on 0.0% of their ticks (0 of 143628)
+rules s3.0.0 (families nature 2, city 2, bridge 1; only nature) · local-test 1.2 · the ladder uses the same engine.

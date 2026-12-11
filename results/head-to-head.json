@@ -1,0 +1,310 @@
+{
+  "wins": 24,
+  "losses": 6,
+  "draws": 0,
+  "setsWon": 11,
+  "setsLost": 2,
+  "setsDrawn": 2,
+  "results": [
+    {
+      "seed": 347360974,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        37167,
+        0
+      ]
+    },
+    {
+      "seed": 347360974,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        0,
+        37167
+      ]
+    },
+    {
+      "seed": 2571109719,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        37201,
+        0
+      ]
+    },
+    {
+      "seed": 2571109719,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        0,
+        37201
+      ]
+    },
+    {
+      "seed": 594336732,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        33488,
+        4119
+      ]
+    },
+    {
+      "seed": 594336732,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        4140,
+        33488
+      ]
+    },
+    {
+      "seed": 2776165989,
+      "side": 0,
+      "winner": 1,
+      "reason": "eliminated",
+      "score": [
+        920,
+        4
+      ]
+    },
+    {
+      "seed": 2776165989,
+      "side": 1,
+      "winner": 0,
+      "reason": "eliminated",
+      "score": [
+        4,
+        920
+      ]
+    },
+    {
+      "seed": 788833522,
+      "side": 0,
+      "winner": 0,
+      "reason": "eliminated",
+      "score": [
+        5070,
+        1092
+      ]
+    },
+    {
+      "seed": 788833522,
+      "side": 1,
+      "winner": 1,
+      "reason": "eliminated",
+      "score": [
+        996,
+        3458
+      ]
+    },
+    {
+      "seed": 2970844027,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        55926,
+        0
+      ]
+    },
+    {
+      "seed": 2970844027,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        0,
+        56356
+      ]
+    },
+    {
+      "seed": 993997184,
+      "side": 0,
+      "winner": 1,
+      "reason": "eliminated",
+      "score": [
+        8012,
+        800
+      ]
+    },
+    {
+      "seed": 993997184,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        0,
+        3960
+      ]
+    },
+    {
+      "seed": 3184247817,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        28829,
+        401
+      ]
+    },
+    {
+      "seed": 3184247817,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        538,
+        30010
+      ]
+    },
+    {
+      "seed": 3352795798,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        41727,
+        0
+      ]
+    },
+    {
+      "seed": 3352795798,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        954,
+        41727
+      ]
+    },
+    {
+      "seed": 1239568671,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        29770,
+        308
+      ]
+    },
+    {
+      "seed": 1239568671,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        0,
+        46626
+      ]
+    },
+    {
+      "seed": 3549325220,
+      "side": 0,
+      "winner": 1,
+      "reason": "eliminated",
+      "score": [
+        4328,
+        908
+      ]
+    },
+    {
+      "seed": 3549325220,
+      "side": 1,
+      "winner": 0,
+      "reason": "eliminated",
+      "score": [
+        904,
+        4328
+      ]
+    },
+    {
+      "seed": 1436170797,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        33573,
+        99
+      ]
+    },
+    {
+      "seed": 1436170797,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        99,
+        33573
+      ]
+    },
+    {
+      "seed": 3752259770,
+      "side": 0,
+      "winner": 0,
+      "reason": "eliminated",
+      "score": [
+        856,
+        0
+      ]
+    },
+    {
+      "seed": 3752259770,
+      "side": 1,
+      "winner": 1,
+      "reason": "eliminated",
+      "score": [
+        0,
+        1520
+      ]
+    },
+    {
+      "seed": 1639089859,
+      "side": 0,
+      "winner": 1,
+      "reason": "eliminated",
+      "score": [
+        3940,
+        1168
+      ]
+    },
+    {
+      "seed": 1639089859,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        732,
+        4520
+      ]
+    },
+    {
+      "seed": 3931725128,
+      "side": 0,
+      "winner": 0,
+      "reason": "hill_locked",
+      "score": [
+        24255,
+        0
+      ]
+    },
+    {
+      "seed": 3931725128,
+      "side": 1,
+      "winner": 1,
+      "reason": "hill_locked",
+      "score": [
+        0,
+        35198
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+WIN   vs brawler seed 3041712678 side 0  eliminated t=1797  dealt 507 taken 330  refused 0
+WIN   vs brawler seed 3041712678 side 1  eliminated t=1909  dealt 481 taken 374  refused 0
+WIN   vs brawler seed 3428989595 side 0  hill_locked t=4321  dealt 312 taken 152  refused 0
+LOSS  vs brawler seed 3428989595 side 1  eliminated t=2007  dealt 474 taken 535  refused 0
+WIN   vs brawler seed 1788458060 side 0  hill_locked t=4688  dealt 462 taken 391  refused 0
+WIN   vs brawler seed 1788458060 side 1  eliminated t=1838  dealt 461 taken 375  refused 0
+WIN   vs holder  seed 3041712678 side 0  hill_locked t=4137  dealt 425 taken 247  refused 0
+WIN   vs holder  seed 3041712678 side 1  eliminated t=1973  dealt 464 taken 307  refused 0
+WIN   vs holder  seed 3428989595 side 0  hill_locked t=4180  dealt 264 taken 158  refused 0
+WIN   vs holder  seed 3428989595 side 1  eliminated t=2471  dealt 484 taken 403  refused 0
+WIN   vs holder  seed 1788458060 side 0  hill_locked t=4148  dealt 332 taken 204  refused 0
+WIN   vs holder  seed 1788458060 side 1  eliminated t=2887  dealt 429 taken 421  refused 0
+LOSS  vs hunter  seed 3041712678 side 0  eliminated t=1548  dealt 297 taken 540  refused 0
+WIN   vs hunter  seed 3041712678 side 1  eliminated t=1874  dealt 392 taken 383  refused 0
+WIN   vs hunter  seed 3428989595 side 0  hill_locked t=4281  dealt 147 taken 237  refused 0
+WIN   vs hunter  seed 3428989595 side 1  hill_locked t=4021  dealt 171 taken 137  refused 0
+WIN   vs hunter  seed 1788458060 side 0  eliminated t=1613  dealt 386 taken 339  refused 0
+WIN   vs hunter  seed 1788458060 side 1  hill_locked t=4481  dealt 227 taken 255  refused 0
+
+=== summary ===
+games 18  W-L-D 16-2-0  win rate 88.9%  (844 ms/game)
+  vs brawler  5-1-0
+  vs holder   6-0-0
+  vs hunter   5-1-0
+damage dealt/taken per game 373/322   refused orders per game 0.0   tick errors 0 in 0/18 games   matches aborted 0
+replays verified 18/18
+draft: apc + apc + mbt + scout (your draft())
+buildings: your hulls were blocked by a building or a corner on 0.2% of their ticks (274 of 147985)
+rules s3.0.0 (families nature 2, city 2, bridge 1; only city) · local-test 1.2 · the ladder uses the same engine.
