@@ -1,0 +1,723 @@
+{
+  "candidate": "experiments/round9/v6-adaptive-planner.js",
+  "rules": "s3.0.1",
+  "seeds": {
+    "nature": [
+      1533608589,
+      534253039
+    ],
+    "city": [
+      2172884926,
+      3796572489
+    ],
+    "bridge": [
+      3171976284,
+      3521756483
+    ]
+  },
+  "byFamily": {
+    "nature": {
+      "losses": 11,
+      "wins": 9
+    },
+    "city": {
+      "wins": 13,
+      "losses": 3,
+      "draws": 4
+    },
+    "bridge": {
+      "wins": 13,
+      "losses": 3,
+      "draws": 4
+    }
+  },
+  "byOpponent": {
+    "brawler": {
+      "losses": 4,
+      "wins": 8
+    },
+    "holder": {
+      "losses": 1,
+      "wins": 11
+    },
+    "hunter": {
+      "losses": 7,
+      "wins": 5
+    },
+    "starter": {
+      "wins": 9,
+      "losses": 3
+    },
+    "v1": {
+      "wins": 2,
+      "losses": 2,
+      "draws": 8
+    }
+  },
+  "wins": 35,
+  "losses": 17,
+  "draws": 8,
+  "games": 60,
+  "records": [
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "brawler",
+      "side": 0,
+      "result": "losses",
+      "ticks": 1333,
+      "reason": "eliminated",
+      "score": 2030,
+      "opponentScore": 1360
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "brawler",
+      "side": 1,
+      "result": "losses",
+      "ticks": 1798,
+      "reason": "eliminated",
+      "score": 1568,
+      "opponentScore": 1456
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "holder",
+      "side": 0,
+      "result": "losses",
+      "ticks": 2399,
+      "reason": "eliminated",
+      "score": 2229,
+      "opponentScore": 3596
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "holder",
+      "side": 1,
+      "result": "wins",
+      "ticks": 2221,
+      "reason": "eliminated",
+      "score": 3142,
+      "opponentScore": 1004
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "hunter",
+      "side": 0,
+      "result": "losses",
+      "ticks": 1410,
+      "reason": "eliminated",
+      "score": 1621,
+      "opponentScore": 1880
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "hunter",
+      "side": 1,
+      "result": "losses",
+      "ticks": 1495,
+      "reason": "eliminated",
+      "score": 1559,
+      "opponentScore": 720
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "starter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 1381,
+      "reason": "eliminated",
+      "score": 1723,
+      "opponentScore": 40
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "starter",
+      "side": 1,
+      "result": "wins",
+      "ticks": 1902,
+      "reason": "eliminated",
+      "score": 1882,
+      "opponentScore": 772
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "v1",
+      "side": 0,
+      "result": "wins",
+      "ticks": 4481,
+      "reason": "hill_locked",
+      "score": 11101,
+      "opponentScore": 0
+    },
+    {
+      "family": "nature",
+      "seed": 1533608589,
+      "foe": "v1",
+      "side": 1,
+      "result": "wins",
+      "ticks": 4481,
+      "reason": "hill_locked",
+      "score": 11101,
+      "opponentScore": 0
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "brawler",
+      "side": 0,
+      "result": "losses",
+      "ticks": 1501,
+      "reason": "eliminated",
+      "score": 3808,
+      "opponentScore": 728
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "brawler",
+      "side": 1,
+      "result": "losses",
+      "ticks": 2031,
+      "reason": "eliminated",
+      "score": 2973,
+      "opponentScore": 1232
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "holder",
+      "side": 0,
+      "result": "wins",
+      "ticks": 1770,
+      "reason": "eliminated",
+      "score": 2756,
+      "opponentScore": 892
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "holder",
+      "side": 1,
+      "result": "wins",
+      "ticks": 4241,
+      "reason": "hill_locked",
+      "score": 31174,
+      "opponentScore": 0
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "hunter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 1456,
+      "reason": "eliminated",
+      "score": 692,
+      "opponentScore": 860
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "hunter",
+      "side": 1,
+      "result": "losses",
+      "ticks": 1881,
+      "reason": "eliminated",
+      "score": 7190,
+      "opponentScore": 632
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "starter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 1781,
+      "reason": "eliminated",
+      "score": 3247,
+      "opponentScore": 1400
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "starter",
+      "side": 1,
+      "result": "losses",
+      "ticks": 1787,
+      "reason": "eliminated",
+      "score": 2771,
+      "opponentScore": 324
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "v1",
+      "side": 0,
+      "result": "losses",
+      "ticks": 2617,
+      "reason": "eliminated",
+      "score": 1539,
+      "opponentScore": 3978
+    },
+    {
+      "family": "nature",
+      "seed": 534253039,
+      "foe": "v1",
+      "side": 1,
+      "result": "losses",
+      "ticks": 1845,
+      "reason": "eliminated",
+      "score": 703,
+      "opponentScore": 3402
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "brawler",
+      "side": 0,
+      "result": "wins",
+      "ticks": 4683,
+      "reason": "hill_locked",
+      "score": 1507,
+      "opponentScore": 800
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "brawler",
+      "side": 1,
+      "result": "wins",
+      "ticks": 2109,
+      "reason": "eliminated",
+      "score": 1567,
+      "opponentScore": 1044
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "holder",
+      "side": 0,
+      "result": "wins",
+      "ticks": 4219,
+      "reason": "hill_locked",
+      "score": 4037,
+      "opponentScore": 0
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "holder",
+      "side": 1,
+      "result": "wins",
+      "ticks": 2419,
+      "reason": "eliminated",
+      "score": 1659,
+      "opponentScore": 1728
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "hunter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 2157,
+      "reason": "eliminated",
+      "score": 7530,
+      "opponentScore": 980
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "hunter",
+      "side": 1,
+      "result": "losses",
+      "ticks": 1757,
+      "reason": "eliminated",
+      "score": 2880,
+      "opponentScore": 891
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "starter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 4781,
+      "reason": "hill_locked",
+      "score": 3874,
+      "opponentScore": 524
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "starter",
+      "side": 1,
+      "result": "wins",
+      "ticks": 4721,
+      "reason": "hill_locked",
+      "score": 7018,
+      "opponentScore": 615
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "v1",
+      "side": 0,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 4618,
+      "opponentScore": 4618
+    },
+    {
+      "family": "city",
+      "seed": 2172884926,
+      "foe": "v1",
+      "side": 1,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 4618,
+      "opponentScore": 4618
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "brawler",
+      "side": 0,
+      "result": "wins",
+      "ticks": 4561,
+      "reason": "hill_locked",
+      "score": 10502,
+      "opponentScore": 0
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "brawler",
+      "side": 1,
+      "result": "wins",
+      "ticks": 1419,
+      "reason": "eliminated",
+      "score": 7134,
+      "opponentScore": 0
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "holder",
+      "side": 0,
+      "result": "wins",
+      "ticks": 3880,
+      "reason": "hill_locked",
+      "score": 14728,
+      "opponentScore": 0
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "holder",
+      "side": 1,
+      "result": "wins",
+      "ticks": 2704,
+      "reason": "eliminated",
+      "score": 6910,
+      "opponentScore": 1304
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "hunter",
+      "side": 0,
+      "result": "losses",
+      "ticks": 1893,
+      "reason": "eliminated",
+      "score": 9130,
+      "opponentScore": 764
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "hunter",
+      "side": 1,
+      "result": "losses",
+      "ticks": 2204,
+      "reason": "eliminated",
+      "score": 8634,
+      "opponentScore": 608
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "starter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 4601,
+      "reason": "hill_locked",
+      "score": 50420,
+      "opponentScore": 0
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "starter",
+      "side": 1,
+      "result": "wins",
+      "ticks": 4601,
+      "reason": "hill_locked",
+      "score": 50420,
+      "opponentScore": 0
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "v1",
+      "side": 0,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 18408,
+      "opponentScore": 18408
+    },
+    {
+      "family": "city",
+      "seed": 3796572489,
+      "foe": "v1",
+      "side": 1,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 18408,
+      "opponentScore": 18408
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "brawler",
+      "side": 0,
+      "result": "wins",
+      "ticks": 2019,
+      "reason": "eliminated",
+      "score": 1972,
+      "opponentScore": 735
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "brawler",
+      "side": 1,
+      "result": "wins",
+      "ticks": 2450,
+      "reason": "eliminated",
+      "score": 3071,
+      "opponentScore": 555
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "holder",
+      "side": 0,
+      "result": "wins",
+      "ticks": 2713,
+      "reason": "eliminated",
+      "score": 1754,
+      "opponentScore": 1464
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "holder",
+      "side": 1,
+      "result": "wins",
+      "ticks": 2962,
+      "reason": "eliminated",
+      "score": 2117,
+      "opponentScore": 1866
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "hunter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 3591,
+      "reason": "hill_locked",
+      "score": 7501,
+      "opponentScore": 1455
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "hunter",
+      "side": 1,
+      "result": "wins",
+      "ticks": 1751,
+      "reason": "eliminated",
+      "score": 2998,
+      "opponentScore": 1089
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "starter",
+      "side": 0,
+      "result": "losses",
+      "ticks": 4637,
+      "reason": "eliminated",
+      "score": 13540,
+      "opponentScore": 882
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "starter",
+      "side": 1,
+      "result": "losses",
+      "ticks": 3736,
+      "reason": "eliminated",
+      "score": 9574,
+      "opponentScore": 702
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "v1",
+      "side": 0,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 4560,
+      "opponentScore": 4560
+    },
+    {
+      "family": "bridge",
+      "seed": 3171976284,
+      "foe": "v1",
+      "side": 1,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 4560,
+      "opponentScore": 4560
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "brawler",
+      "side": 0,
+      "result": "wins",
+      "ticks": 2307,
+      "reason": "eliminated",
+      "score": 2462,
+      "opponentScore": 861
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "brawler",
+      "side": 1,
+      "result": "wins",
+      "ticks": 1701,
+      "reason": "eliminated",
+      "score": 2927,
+      "opponentScore": 172
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "holder",
+      "side": 0,
+      "result": "wins",
+      "ticks": 3143,
+      "reason": "eliminated",
+      "score": 3617,
+      "opponentScore": 967
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "holder",
+      "side": 1,
+      "result": "wins",
+      "ticks": 2846,
+      "reason": "eliminated",
+      "score": 3599,
+      "opponentScore": 1295
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "hunter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 2540,
+      "reason": "eliminated",
+      "score": 10470,
+      "opponentScore": 516
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "hunter",
+      "side": 1,
+      "result": "losses",
+      "ticks": 1583,
+      "reason": "eliminated",
+      "score": 3008,
+      "opponentScore": 2003
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "starter",
+      "side": 0,
+      "result": "wins",
+      "ticks": 4741,
+      "reason": "hill_locked",
+      "score": 15074,
+      "opponentScore": 3384
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "starter",
+      "side": 1,
+      "result": "wins",
+      "ticks": 4741,
+      "reason": "hill_locked",
+      "score": 13595,
+      "opponentScore": 4100
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "v1",
+      "side": 0,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 8692,
+      "opponentScore": 8692
+    },
+    {
+      "family": "bridge",
+      "seed": 3521756483,
+      "foe": "v1",
+      "side": 1,
+      "result": "draws",
+      "ticks": 4800,
+      "reason": "draw",
+      "score": 8692,
+      "opponentScore": 8692
+    }
+  ]
+}

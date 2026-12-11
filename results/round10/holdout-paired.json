@@ -1,0 +1,74 @@
+{
+  "games": 90,
+  "improved": 23,
+  "worse": 8,
+  "unchanged": 59,
+  "baselinePoints": 66,
+  "candidatePoints": 80,
+  "byFamily": {
+    "nature": {
+      "games": 30,
+      "baseline": 24,
+      "candidate": 27
+    },
+    "city": {
+      "games": 30,
+      "baseline": 23,
+      "candidate": 29
+    },
+    "bridge": {
+      "games": 30,
+      "baseline": 19,
+      "candidate": 24
+    }
+  },
+  "byOpponent": {
+    "brawler": {
+      "games": 18,
+      "baseline": 15,
+      "candidate": 18
+    },
+    "holder": {
+      "games": 18,
+      "baseline": 16,
+      "candidate": 15
+    },
+    "hunter": {
+      "games": 18,
+      "baseline": 12,
+      "candidate": 15
+    },
+    "starter": {
+      "games": 18,
+      "baseline": 14,
+      "candidate": 18
+    },
+    "v1": {
+      "games": 18,
+      "baseline": 9,
+      "candidate": 14
+    }
+  },
+  "aheadElimination": {
+    "baseline": 14,
+    "candidate": 2
+  },
+  "health": {
+    "baseline": {
+      "calls": 307234,
+      "exceptions": 0,
+      "nullOrders": 0,
+      "over2ms": 72
+    },
+    "candidate": {
+      "calls": 327911,
+      "exceptions": 0,
+      "nullOrders": 0,
+      "over2ms": 80
+    }
+  },
+  "weightedScoreRate": {
+    "baseline": 0.7766666666666666,
+    "candidate": 0.9033333333333333
+  }
+}

@@ -75,6 +75,29 @@ node experiments/round4/evaluate-exact.mjs experiments/round4/v3-adaptive-route.
 ```
 
 Campaign eligibility and any reward are separate from the software's publication.
-At the latest official check, V1 had only one ranked set; the 100-set threshold
+At the time of that check, V1 had only one ranked set; the 100-set threshold
 has not been met. No bounty has been submitted or paid. Live status is available
 from the [bot page](https://battle.training/bots/atlas-grid-261210).
+
+## State-aware objective scheduler — experimental V7 (December 10, 2026)
+
+The second official ranked set [m_66e8afcc5dde](https://battle.training/matches/m_66e8afcc5dde) ended in a 0–2 loss. Both public replay hashes reproduced under the exact s3.0.1 rules. Atlas Grid lost both games despite an initial score lead, reaching 700 points in each. These are two games of one official ranked set, not two additional ranked sets.
+
+The previous joint score planner V6 did not generalize: its separate 60-game holdout yielded 35W/17L/8D against V1's 38W/14L/8D. V7 instead preserves productive objective assignments and replans using observed ownership and occupancy changes. It is isolated from the active controller.
+
+| Independent holdout (nine fresh seeds, five opponents, both sides) | Wins | Losses | Draws | Ahead-on-score elimination losses |
+| --- | ---: | ---: | ---: | ---: |
+| V1 | 61 | 19 | 10 | 14 |
+| V7 | 80 | 10 | 0 | 2 |
+
+V7 won 14 of 18 direct games versus V1; paired comparisons improved 23 cases, worsened eight, and left 59 unchanged. All three map families improved on the holdout, although the preliminary bridge score regressed slightly and the holdout holder opponent regressed by one win. The 60-game preliminary screen for each version is separate. Local profiling found no exceptions or null orders across 327,911 V7 ticks, but 80 ticks exceeded 2ms, with a 548.55ms maximum under concurrent local execution. Wall-clock timing includes host contention, so this is not proof that the server execution budget is met. The active V1 remains unchanged; the ladder ranks controller versions separately, and retention of ranked eligibility on upload is not confirmed.
+
+Reproduce using the same SDK/rules snapshot procedure above:
+
+```sh
+node experiments/round10/evaluate-instrumented.mjs controller.js 3 79000 > baseline.json
+node experiments/round10/evaluate-instrumented.mjs experiments/round10/v7-state-planner.js 3 79000 > candidate.json
+node experiments/round10/compare-paired.mjs baseline.json candidate.json
+```
+
+Raw local per-game summaries, matched-case comparisons and official read-only status are under `results/round9/` and `results/round10/`. On the official API at 2026-12-11 04:36 UTC, V1 had two ranked sets, rating 1071, conservative score 621 (starter 833), and no reported health faults. No bounty claim or payment has occurred. V7 is an experimental game-simulator controller, not an active official version.
