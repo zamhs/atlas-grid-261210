@@ -1,0 +1,602 @@
+[
+  {
+    "case": {
+      "family": "nature",
+      "seed": 4284725965,
+      "foe": "v1",
+      "side": 0,
+      "variant": "fast",
+      "result": "loss",
+      "reason": "hp",
+      "ticks": 4800,
+      "score": 18516,
+      "opponentScore": 18516
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "scoreLead": 0,
+        "center": "empty",
+        "owner": null,
+        "ownPiecesAtCenter": 0,
+        "alive": 4,
+        "hp": 4.0
+      },
+      {
+        "tick": 600,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 1200,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 1800,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 2400,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 3000,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 3600,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 4200,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      }
+    ],
+    "center": {
+      "empty": 10,
+      "contested": 4290
+    },
+    "scoreLead": {
+      "tie": 4800
+    },
+    "centerOwnPieces": {
+      "2": 83,
+      "1": 4217
+    }
+  },
+  {
+    "case": {
+      "family": "nature",
+      "seed": 4284725965,
+      "foe": "v1",
+      "side": 1,
+      "variant": "fast",
+      "result": "loss",
+      "reason": "hp",
+      "ticks": 4800,
+      "score": 18516,
+      "opponentScore": 18516
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "scoreLead": 0,
+        "center": "empty",
+        "owner": null,
+        "ownPiecesAtCenter": 0,
+        "alive": 4,
+        "hp": 4.0
+      },
+      {
+        "tick": 600,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 1200,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 1800,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 2400,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 3000,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 3600,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      },
+      {
+        "tick": 4200,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 2,
+        "hp": 2.0
+      }
+    ],
+    "center": {
+      "empty": 10,
+      "contested": 4290
+    },
+    "scoreLead": {
+      "tie": 4800
+    },
+    "centerOwnPieces": {
+      "2": 83,
+      "1": 4217
+    }
+  },
+  {
+    "case": {
+      "family": "city",
+      "seed": 3900005208,
+      "foe": "v1",
+      "side": 0,
+      "variant": "fast",
+      "result": "loss",
+      "reason": "hill_locked",
+      "ticks": 4618,
+      "score": 14848,
+      "opponentScore": 17770
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "scoreLead": 0,
+        "center": "empty",
+        "owner": null,
+        "ownPiecesAtCenter": 0,
+        "alive": 4,
+        "hp": 4.0
+      },
+      {
+        "tick": 600,
+        "scoreLead": -1614,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.99375
+      },
+      {
+        "tick": 1200,
+        "scoreLead": -2922,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.8573863636363637
+      },
+      {
+        "tick": 1800,
+        "scoreLead": -2922,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.8573863636363637
+      },
+      {
+        "tick": 2400,
+        "scoreLead": -2922,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.8573863636363637
+      },
+      {
+        "tick": 3000,
+        "scoreLead": -2922,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.8573863636363637
+      },
+      {
+        "tick": 3600,
+        "scoreLead": -2922,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.8573863636363637
+      },
+      {
+        "tick": 4200,
+        "scoreLead": -2922,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.8573863636363637
+      }
+    ],
+    "center": {
+      "empty": 10,
+      "contested": 4108
+    },
+    "scoreLead": {
+      "tie": 312,
+      "behind": 4306
+    },
+    "centerOwnPieces": {
+      "2": 4034,
+      "1": 84
+    }
+  },
+  {
+    "case": {
+      "family": "city",
+      "seed": 3900005208,
+      "foe": "v1",
+      "side": 1,
+      "variant": "fast",
+      "result": "loss",
+      "reason": "hill_locked",
+      "ticks": 4678,
+      "score": 15980,
+      "opponentScore": 17936
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "scoreLead": 0,
+        "center": "empty",
+        "owner": null,
+        "ownPiecesAtCenter": 0,
+        "alive": 4,
+        "hp": 4.0
+      },
+      {
+        "tick": 600,
+        "scoreLead": -1614,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.9454545454545453
+      },
+      {
+        "tick": 1200,
+        "scoreLead": -1956,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.909090909090909
+      },
+      {
+        "tick": 1800,
+        "scoreLead": -1956,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.909090909090909
+      },
+      {
+        "tick": 2400,
+        "scoreLead": -1956,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.909090909090909
+      },
+      {
+        "tick": 3000,
+        "scoreLead": -1956,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.909090909090909
+      },
+      {
+        "tick": 3600,
+        "scoreLead": -1956,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.909090909090909
+      },
+      {
+        "tick": 4200,
+        "scoreLead": -1956,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 2,
+        "alive": 4,
+        "hp": 3.909090909090909
+      }
+    ],
+    "center": {
+      "empty": 10,
+      "contested": 4168
+    },
+    "scoreLead": {
+      "tie": 312,
+      "behind": 4366
+    },
+    "centerOwnPieces": {
+      "1": 85,
+      "2": 4093
+    }
+  },
+  {
+    "case": {
+      "family": "bridge",
+      "seed": 1630223516,
+      "foe": "v1",
+      "side": 0,
+      "variant": "fast",
+      "result": "loss",
+      "reason": "hill_locked",
+      "ticks": 4231,
+      "score": 8062,
+      "opponentScore": 13880
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "scoreLead": 0,
+        "center": "empty",
+        "owner": null,
+        "ownPiecesAtCenter": 0,
+        "alive": 4,
+        "hp": 4.0
+      },
+      {
+        "tick": 600,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.6454545454545455
+      },
+      {
+        "tick": 1200,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.4727272727272727
+      },
+      {
+        "tick": 1800,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.3
+      },
+      {
+        "tick": 2400,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.118181818181818
+      },
+      {
+        "tick": 3000,
+        "scoreLead": -1242,
+        "center": "held",
+        "owner": 1,
+        "ownPiecesAtCenter": 0,
+        "alive": 3,
+        "hp": 3.0
+      },
+      {
+        "tick": 3600,
+        "scoreLead": -3341,
+        "center": "held",
+        "owner": 1,
+        "ownPiecesAtCenter": 0,
+        "alive": 3,
+        "hp": 2.525
+      },
+      {
+        "tick": 4200,
+        "scoreLead": -5663,
+        "center": "held",
+        "owner": 1,
+        "ownPiecesAtCenter": 0,
+        "alive": 1,
+        "hp": 1.0
+      }
+    ],
+    "center": {
+      "empty": 10,
+      "contested": 2406,
+      "other": 1315
+    },
+    "scoreLead": {
+      "tie": 2794,
+      "behind": 1437
+    },
+    "centerOwnPieces": {
+      "1": 2407,
+      "0": 1324
+    }
+  },
+  {
+    "case": {
+      "family": "bridge",
+      "seed": 1630223516,
+      "foe": "v1",
+      "side": 1,
+      "variant": "fast",
+      "result": "loss",
+      "reason": "hill_locked",
+      "ticks": 4231,
+      "score": 8062,
+      "opponentScore": 13880
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "scoreLead": 0,
+        "center": "empty",
+        "owner": null,
+        "ownPiecesAtCenter": 0,
+        "alive": 4,
+        "hp": 4.0
+      },
+      {
+        "tick": 600,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.6454545454545455
+      },
+      {
+        "tick": 1200,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.4727272727272727
+      },
+      {
+        "tick": 1800,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.3
+      },
+      {
+        "tick": 2400,
+        "scoreLead": 0,
+        "center": "contested",
+        "owner": null,
+        "ownPiecesAtCenter": 1,
+        "alive": 4,
+        "hp": 3.118181818181818
+      },
+      {
+        "tick": 3000,
+        "scoreLead": -1242,
+        "center": "held",
+        "owner": 0,
+        "ownPiecesAtCenter": 0,
+        "alive": 3,
+        "hp": 3.0
+      },
+      {
+        "tick": 3600,
+        "scoreLead": -3341,
+        "center": "held",
+        "owner": 0,
+        "ownPiecesAtCenter": 0,
+        "alive": 3,
+        "hp": 2.525
+      },
+      {
+        "tick": 4200,
+        "scoreLead": -5663,
+        "center": "held",
+        "owner": 0,
+        "ownPiecesAtCenter": 0,
+        "alive": 1,
+        "hp": 1.0
+      }
+    ],
+    "center": {
+      "empty": 10,
+      "contested": 2406,
+      "other": 1315
+    },
+    "scoreLead": {
+      "tie": 2794,
+      "behind": 1437
+    },
+    "centerOwnPieces": {
+      "1": 2407,
+      "0": 1324
+    }
+  }
+]

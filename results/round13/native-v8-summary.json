@@ -1,0 +1,62 @@
+{
+  "script": {
+    "load": {
+      "n": 18,
+      "p99Ms": 0.716042,
+      "maxMs": 1.15875,
+      "maxCallbacks": 1,
+      "maxSampledBytes": 114784
+    },
+    "draft": {
+      "n": 18,
+      "p99Ms": 0.008458,
+      "maxMs": 0.009083,
+      "maxCallbacks": 0,
+      "maxSampledBytes": 1325680
+    },
+    "hello": {
+      "n": 18,
+      "p99Ms": 96.387667,
+      "maxMs": 99.138917,
+      "maxCallbacks": 231,
+      "maxSampledBytes": 1544960
+    },
+    "tick": {
+      "n": 57376,
+      "p99Ms": 0.272125,
+      "maxMs": 0.793292,
+      "maxCallbacks": 2,
+      "maxSampledBytes": 1550928
+    }
+  },
+  "module": {
+    "load": {
+      "n": 18,
+      "p99Ms": 1.179542,
+      "maxMs": 1.831917,
+      "maxCallbacks": 1,
+      "maxSampledBytes": 115744
+    },
+    "draft": {
+      "n": 18,
+      "p99Ms": 0.012584,
+      "maxMs": 0.017458,
+      "maxCallbacks": 0,
+      "maxSampledBytes": 1326640
+    },
+    "hello": {
+      "n": 18,
+      "p99Ms": 109.185875,
+      "maxMs": 200.308958,
+      "maxCallbacks": 231,
+      "maxSampledBytes": 1545920
+    },
+    "tick": {
+      "n": 57376,
+      "p99Ms": 0.3045,
+      "maxMs": 0.855416,
+      "maxCallbacks": 2,
+      "maxSampledBytes": 1551888
+    }
+  }
+}

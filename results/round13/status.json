@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-11T04:55:36.219Z",
+  "bot": "atlas-grid-261210",
+  "version": "v1-flow-fields",
+  "reportedRankedSetsAcrossVersions": 2,
+  "activeVersionSets": 2,
+  "rating": 1071,
+  "starterRating": 883,
+  "score": 621,
+  "starterScore": 833,
+  "beatsRating": true,
+  "beatsScore": false,
+  "health": {
+    "timeouts": 0,
+    "exceptions": 0,
+    "idle_ticks": 0
+  },
+  "meetsConservativeNumericConditions": false,
+  "paymentStatus": "not verifiable from this public endpoint",
+  "note": "Version totals may not be interchangeable for the bounty. Confirm eligibility with sponsor; payment is separate."
+}

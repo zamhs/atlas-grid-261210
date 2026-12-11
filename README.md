@@ -198,3 +198,50 @@ The remaining 98 sets would require approximately 6.2 per day until the stated
 scheduler throughput. No new official ranked set, activation, bounty submission
 or payment in this round. Source, test summaries and paired outcomes are in
 `experiments/round12/` and `results/round12/`.
+
+## Round 13: regression diagnosis and lead-gated hybrid
+
+The six previous direct V7 Fast losses split into two equal-score health
+ tiebreak losses and four objective-lock losses. In the city traces the
+central objective was contested for over 4,000 ticks while the score deficit
+persisted. The bridge traces show loss of central occupancy and a growing
+deficit. These are game-simulator observations, not proof of a single cause.
+The original and optimized V7 implementations previously agreed exactly.
+V8 combines the V1 allocation policy when not ahead with the V7 policy when
+ahead and holding an objective. It improved the development cases (15W/3L,
+3W/3L direct against V1, compared with V7's 11W/7L and 0W/6L), but failed to
+generalize. The independent paired 60-game results (offset 115000, two seeds
+per map family, five opponents, both sides) were:
+
+| Controller | W | L | D | Ahead elimination losses | Direct vs V1 W/L/D |
+| --- | ---: | ---: | ---: | ---: | --- |
+| V1 | 42 | 12 | 6 | 7 | 3/3/6 |
+| V7 Fast | 54 | 6 | 0 | 2 | 10/2/0 |
+| V8 | 40 | 20 | 0 | 5 | 5/7/0 |
+
+V7's matched score-rate difference (win=1, draw=.5) was +15 percentage
+points, with a descriptive stratified seed-block bootstrap 95% interval
+[+10,+20]. V8's difference was -8.33 points, interval [-25,+8.33]. With only
+six independent map seeds the intervals are exploratory, not proof of
+population performance. All controllers had zero tick exceptions/null orders.
+V8's 57,376 development ticks reproduced exactly in the native QuickJS probe
+in both script and module modes (114,752 comparisons of the same observations),
+max 2 callbacks/tick and 231/hello, p99 CPU 0.272/0.305 ms, maximum sampled
+allocator bytes 1,551,888. No unexpected interruptions. Hosted configuration
+is still not certified. V8 is rejected for deployment; V1 stays active and V7
+Fast remains experimental. No official ranked increment or reward claim.
+
+Reproduce with the prior SDK and native probe setup:
+
+```sh
+node experiments/round13/development-cases.mjs > development-results.json
+for version in controller.js experiments/round11/v7-fast.js experiments/round13/v8-lead-gated.js; do
+  node experiments/round10/evaluate-instrumented.mjs "$version" 2 115000
+done
+for mode in script module; do
+  experiments/round12/native-budget experiments/round13/v8-lead-gated.js experiments/round13/development-fixtures.jsonl "$mode"
+done
+```
+
+The 18 baseline development cases repeat the earlier inputs as controls, not
+independent new evidence. Results and trace aggregates are under `results/round13/`.

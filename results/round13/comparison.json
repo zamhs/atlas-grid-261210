@@ -1,0 +1,148 @@
+{
+  "v1": {
+    "games": 60,
+    "wins": 42,
+    "losses": 12,
+    "draws": 6,
+    "scoreRate": 0.75,
+    "aheadElimination": 7,
+    "direct": {
+      "draws": 6,
+      "losses": 3,
+      "wins": 3
+    },
+    "families": {
+      "nature": {
+        "wins": 14,
+        "draws": 2,
+        "losses": 4
+      },
+      "city": {
+        "losses": 7,
+        "wins": 11,
+        "draws": 2
+      },
+      "bridge": {
+        "wins": 17,
+        "losses": 1,
+        "draws": 2
+      }
+    },
+    "improved": 0,
+    "worse": 0,
+    "seedBlockDeltas": {
+      "nature": [
+        0.0,
+        0.0
+      ],
+      "city": [
+        0.0,
+        0.0
+      ],
+      "bridge": [
+        0.0,
+        0.0
+      ]
+    },
+    "descriptiveStratifiedSeedBootstrap95": [
+      0.0,
+      0.0
+    ],
+    "exceptions": 0,
+    "nullOrders": 0
+  },
+  "v7": {
+    "games": 60,
+    "wins": 54,
+    "losses": 6,
+    "draws": 0,
+    "scoreRate": 0.9,
+    "aheadElimination": 2,
+    "direct": {
+      "wins": 10,
+      "losses": 2
+    },
+    "families": {
+      "nature": {
+        "wins": 20
+      },
+      "city": {
+        "wins": 14,
+        "losses": 6
+      },
+      "bridge": {
+        "wins": 20
+      }
+    },
+    "improved": 13,
+    "worse": 3,
+    "seedBlockDeltas": {
+      "nature": [
+        0.1,
+        0.4
+      ],
+      "city": [
+        0.1,
+        0.1
+      ],
+      "bridge": [
+        0.1,
+        0.1
+      ]
+    },
+    "descriptiveStratifiedSeedBootstrap95": [
+      0.10000000000000002,
+      0.20000000000000004
+    ],
+    "exceptions": 0,
+    "nullOrders": 0
+  },
+  "v8": {
+    "games": 60,
+    "wins": 40,
+    "losses": 20,
+    "draws": 0,
+    "scoreRate": 0.6666666666666666,
+    "aheadElimination": 5,
+    "direct": {
+      "losses": 7,
+      "wins": 5
+    },
+    "families": {
+      "nature": {
+        "wins": 14,
+        "losses": 6
+      },
+      "city": {
+        "wins": 11,
+        "losses": 9
+      },
+      "bridge": {
+        "wins": 15,
+        "losses": 5
+      }
+    },
+    "improved": 5,
+    "worse": 11,
+    "seedBlockDeltas": {
+      "nature": [
+        -0.1,
+        0.0
+      ],
+      "city": [
+        0.2,
+        -0.3
+      ],
+      "bridge": [
+        -0.4,
+        0.1
+      ]
+    },
+    "descriptiveStratifiedSeedBootstrap95": [
+      -0.25,
+      0.08333333333333333
+    ],
+    "exceptions": 0,
+    "nullOrders": 0
+  }
+}
