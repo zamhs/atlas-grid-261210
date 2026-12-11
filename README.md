@@ -101,3 +101,47 @@ node experiments/round10/compare-paired.mjs baseline.json candidate.json
 ```
 
 Raw local per-game summaries, matched-case comparisons and official read-only status are under `results/round9/` and `results/round10/`. On the official API at 2026-12-11 04:36 UTC, V1 had two ranked sets, rating 1071, conservative score 621 (starter 833), and no reported health faults. No bounty claim or payment has occurred. V7 is an experimental game-simulator controller, not an active official version.
+
+## V7 Fast: decision-equivalent profiling (December 10, 2026)
+
+V7 Fast caches passability, direction offsets and neighbor offsets while preserving
+V7's decisions. Across 48 fresh local games (six seeds, four opponents and both
+sides), all 177,438 comparisons (177,390 ticks plus 48 drafts) agreed exactly.
+The two controllers produced the same 44 wins and four losses, with two losses
+by elimination while ahead. Direct games against V1 ended 10W/2L.
+
+The sequential Node test records current-thread CPU and elapsed time separately.
+CPU p95/p99 were 0.012/0.024 ms for original V7 versus 0.010/0.023 ms for Fast.
+Worst CPU was 0.514 vs 1.987 ms; initialization maximum was 13.193 vs 9.779 ms.
+A Fast tick with 8.146 ms elapsed consumed only 0.104 ms of CPU. Wall-time spikes
+are not automatically controller CPU budget violations; the optimization does
+not improve every tail metric. All 177,390 calls per controller completed.
+
+A separate local QuickJS 1.19.4 Python binding test used six bounded traces with
+five-piece opposition and up to five observed contacts. All 6,927 tick outputs
+per controller matched the Node reference and each other. With a local 10 ms
+CPU time limit per tick and 1 second for initialization, neither timed out.
+Original/Fast p99 CPU were 0.629/0.593 ms and max 1.368/1.701 ms; max hello CPU
+was 189.626/116.871 ms. These timings include local binding/JSON overhead and
+are not a certification of the hosted QuickJS interrupt-unit accounting.
+
+Reproduce from the repository root with the SDK, starter and archived exact
+rules described above. Install the optional free QuickJS binding in an isolated
+virtual environment, not in the game controller:
+
+```sh
+node experiments/round11/profile-equivalence.mjs > equivalence.json
+python3 -m venv experiments/round11/quickjs-venv
+experiments/round11/quickjs-venv/bin/python -m pip install quickjs==1.19.4
+node experiments/round11/quickjs-fixtures.mjs
+experiments/round11/quickjs-venv/bin/python experiments/round11/quickjs-profile.py > quickjs-profile.json
+```
+
+Official OpenAPI: https://api.battle.training/openapi.json . Uploads automatically
+activate passing versions; no documented staging flag or source-only scrimmage
+is available. Scrimmage selects an already uploaded version and is unrated.
+No carryover of the campaign's 100 ranked-set requirement has been confirmed.
+At the public API check on 2026-12-11 04:41 UTC, V1 remained active with 2 ranked
+sets, 1071 rating, 621 conservative score, zero reported timeouts/exceptions/idle
+ticks. V7 Fast is published as experimental code only. No official version
+activation, additional ranked set, bounty claim or payment occurred in this round.

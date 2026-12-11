@@ -9,3 +9,7 @@ account.json
 # Downloaded rule snapshots and raw third-party replays
 experiments/round4/rules-s3.0.1.json
 *.jsonl
+
+# Local QuickJS profiling inputs and environment
+experiments/round11/quickjs-fixtures.jsonl
+experiments/round11/quickjs-venv/

@@ -1,0 +1,67 @@
+{
+  "runtime": "quickjs Python binding 1.19.4, local CPU time limit (not hosted interrupt-unit accounting)",
+  "games": 6,
+  "maxObservedContacts": 5,
+  "comparedTicks": 6927,
+  "crossMismatches": 0,
+  "profiles": {
+    "original": {
+      "helloCpuMs": {
+        "n": 6,
+        "p50": 97.567,
+        "p95": 163.465,
+        "p99": 163.465,
+        "p999": 163.465,
+        "max": 189.626
+      },
+      "tickCpuMs": {
+        "n": 6927,
+        "p50": 0.098,
+        "p95": 0.45,
+        "p99": 0.629,
+        "p999": 1.063,
+        "max": 1.368
+      },
+      "tickWallMs": {
+        "n": 6927,
+        "p50": 0.098667,
+        "p95": 0.460666,
+        "p99": 0.818042,
+        "p999": 6.294458,
+        "max": 53.073041
+      },
+      "timeouts": 0,
+      "errors": 0,
+      "nodeMismatches": 0
+    },
+    "optimized": {
+      "helloCpuMs": {
+        "n": 6,
+        "p50": 69.314,
+        "p95": 96.695,
+        "p99": 96.695,
+        "p999": 96.695,
+        "max": 116.871
+      },
+      "tickCpuMs": {
+        "n": 6927,
+        "p50": 0.096,
+        "p95": 0.439,
+        "p99": 0.593,
+        "p999": 1.073,
+        "max": 1.701
+      },
+      "tickWallMs": {
+        "n": 6927,
+        "p50": 0.096208,
+        "p95": 0.448792,
+        "p99": 0.770084,
+        "p999": 10.312792,
+        "max": 72.825333
+      },
+      "timeouts": 0,
+      "errors": 0,
+      "nodeMismatches": 0
+    }
+  }
+}
