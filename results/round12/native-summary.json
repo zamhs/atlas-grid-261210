@@ -1,0 +1,214 @@
+{
+  "rules": "s3.0.1",
+  "nativeSource": "QuickJS 2021-03-27 from quickjs 1.19.4 sdist",
+  "localTickCallbackLimit": 40,
+  "localInitCallbackLimit": 4000,
+  "localMemoryLimitBytes": 16777216,
+  "gamesPerVariant": 18,
+  "maxObservedContacts": 5,
+  "maxObservedUnits": 4,
+  "nativeModes": {
+    "script": {
+      "load": {
+        "n": 18,
+        "cpuMs": {
+          "p50": 0.671584,
+          "p95": 0.76925,
+          "p99": 0.76925,
+          "p999": 0.76925,
+          "max": 0.780209
+        },
+        "interruptCallbacks": {
+          "p50": 1,
+          "p95": 1,
+          "p99": 1,
+          "p999": 1,
+          "max": 1
+        },
+        "maxSampledAllocatorBytes": 111648
+      },
+      "draft": {
+        "n": 18,
+        "cpuMs": {
+          "p50": 0.006792,
+          "p95": 0.009667,
+          "p99": 0.009667,
+          "p999": 0.009667,
+          "max": 0.009833
+        },
+        "interruptCallbacks": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "p999": 0,
+          "max": 0
+        },
+        "maxSampledAllocatorBytes": 1322544
+      },
+      "hello": {
+        "n": 18,
+        "cpuMs": {
+          "p50": 50.813959,
+          "p95": 95.714916,
+          "p99": 95.714916,
+          "p999": 95.714916,
+          "max": 95.84
+        },
+        "interruptCallbacks": {
+          "p50": 105,
+          "p95": 231,
+          "p99": 231,
+          "p999": 231,
+          "max": 231
+        },
+        "maxSampledAllocatorBytes": 1541824
+      },
+      "tick": {
+        "n": 72649,
+        "cpuMs": {
+          "p50": 0.008667,
+          "p95": 0.231917,
+          "p99": 0.296792,
+          "p999": 0.505083,
+          "max": 0.86175
+        },
+        "interruptCallbacks": {
+          "p50": 0,
+          "p95": 1,
+          "p99": 1,
+          "p999": 2,
+          "max": 2
+        },
+        "maxSampledAllocatorBytes": 1547856
+      }
+    },
+    "module": {
+      "load": {
+        "n": 18,
+        "cpuMs": {
+          "p50": 0.819541,
+          "p95": 1.97675,
+          "p99": 1.97675,
+          "p999": 1.97675,
+          "max": 2.39525
+        },
+        "interruptCallbacks": {
+          "p50": 1,
+          "p95": 1,
+          "p99": 1,
+          "p999": 1,
+          "max": 1
+        },
+        "maxSampledAllocatorBytes": 112256
+      },
+      "draft": {
+        "n": 18,
+        "cpuMs": {
+          "p50": 0.009208,
+          "p95": 0.022125,
+          "p99": 0.022125,
+          "p999": 0.022125,
+          "max": 0.026416
+        },
+        "interruptCallbacks": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "p999": 0,
+          "max": 0
+        },
+        "maxSampledAllocatorBytes": 1323152
+      },
+      "hello": {
+        "n": 18,
+        "cpuMs": {
+          "p50": 69.283625,
+          "p95": 151.493208,
+          "p99": 151.493208,
+          "p999": 151.493208,
+          "max": 177.047125
+        },
+        "interruptCallbacks": {
+          "p50": 105,
+          "p95": 231,
+          "p99": 231,
+          "p999": 231,
+          "max": 231
+        },
+        "maxSampledAllocatorBytes": 1542432
+      },
+      "tick": {
+        "n": 72649,
+        "cpuMs": {
+          "p50": 0.013125,
+          "p95": 0.252833,
+          "p99": 0.41475,
+          "p999": 0.716,
+          "max": 1.287125
+        },
+        "interruptCallbacks": {
+          "p50": 0,
+          "p95": 1,
+          "p99": 1,
+          "p999": 2,
+          "max": 2
+        },
+        "maxSampledAllocatorBytes": 1548464
+      }
+    }
+  },
+  "paired": {
+    "baseline": {
+      "outcomes": {
+        "win": 12,
+        "draw": 4,
+        "loss": 2
+      },
+      "byFamily": {
+        "nature": {
+          "win": 4,
+          "draw": 2
+        },
+        "bridge": {
+          "win": 3,
+          "loss": 1,
+          "draw": 2
+        },
+        "city": {
+          "win": 5,
+          "loss": 1
+        }
+      },
+      "directV1": {
+        "draw": 4,
+        "loss": 1,
+        "win": 1
+      },
+      "aheadEliminationLosses": 1
+    },
+    "fast": {
+      "outcomes": {
+        "loss": 7,
+        "win": 11
+      },
+      "byFamily": {
+        "nature": {
+          "loss": 3,
+          "win": 3
+        },
+        "bridge": {
+          "win": 4,
+          "loss": 2
+        },
+        "city": {
+          "win": 4,
+          "loss": 2
+        }
+      },
+      "directV1": {
+        "loss": 6
+      },
+      "aheadEliminationLosses": 1
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "valid-script": 0,
+    "valid-module": 0,
+    "wrong-script": 3,
+    "wrong-module": 3,
+    "runaway-script": 2,
+    "runaway-module": 2
+  },
+  "passed": 6
+}

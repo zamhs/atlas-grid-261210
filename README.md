@@ -145,3 +145,56 @@ At the public API check on 2026-12-11 04:41 UTC, V1 remained active with 2 ranke
 sets, 1071 rating, 621 conservative score, zero reported timeouts/exceptions/idle
 ticks. V7 Fast is published as experimental code only. No official version
 activation, additional ranked set, bounty claim or payment occurred in this round.
+
+## Native QuickJS budget probe and fresh strategic regression (December 10, 2026)
+
+The local probe builds the upstream QuickJS 2021-03-27 C runtime included in
+`quickjs==1.19.4` and applies explicit interrupt callback limits (40 per tick,
+4000 per initialization or draft), a 16 MiB allocator limit and a 512 KiB stack
+limit. It independently loads the controller as both a global script and an ES
+module, feeds actual public-SDK simulator observations and compares serialized
+orders against the Node reference. The upstream counter polls periodically;
+callback counts are not literal instruction counts or a certification of the
+hosted implementation. JSON parsing and output comparison are outside the
+controller callback budget. Sampled allocator memory is not an allocation peak.
+
+On 18 fresh V7 Fast games (three map seeds, three opponent types, both sides,
+including a legal five-piece opponent), both modes matched all 72,649 tick
+orders and 18 drafts. No unexpected interruption or mismatch occurred. Maximum
+callback counts were 2 per tick and 231 per initialization; p99 CPU was
+0.297/0.415 ms, maximum tick CPU 0.862/1.287 ms (script/module). Sampled allocator
+memory was at most 1,548,464 bytes. The probe's six self-tests correctly detect
+wrong outputs and runaway loops in both modes.
+
+The same paired cases expose a strategic regression: V1 12W/2L/4D, V7 Fast
+11W/7L/0D. V7 Fast lost all six direct games against V1 in this new sample.
+Each variant lost once while ahead on objectives. No strategy was changed and
+V1 remains the active controller. This deliberately includes unfavorable
+results, not just successful historical tests.
+
+To reproduce (macOS/clang, Node.js and Python 3, exact SDK rules as above):
+
+```sh
+mkdir -p experiments/round12/native-quickjs
+# Obtain the quickjs-1.19.4 source archive from https://pypi.org/project/quickjs/1.19.4/#files
+# SHA256: 1205953abc24ff757f4a795304d5d61e4bf1e555c9ef6ec96a132d4b95535484
+# Extract it into experiments/round12/native-quickjs, then:
+q=experiments/round12/native-quickjs/quickjs-1.19.4/upstream-quickjs
+clang -O2 -D_GNU_SOURCE -DCONFIG_BIGNUM -DCONFIG_VERSION='"2021-03-27"' -I "$q" experiments/round12/native-budget.c "$q"/quickjs.c "$q"/cutils.c "$q"/libregexp.c "$q"/libunicode.c "$q"/libbf.c -lm -o experiments/round12/native-budget
+python3 experiments/round12/native-selftest.py
+node experiments/round12/make-native-fixtures.mjs > experiments/round12/paired-results.json
+for mode in script module; do
+  experiments/round12/native-budget experiments/round11/v7-fast.js experiments/round12/native-fixtures.jsonl "$mode" > "experiments/round12/native-$mode.csv"
+done
+python3 experiments/round12/summarize-native.py
+```
+
+The public API snapshot 2026-12-11 04:46:56 UTC confirms V1 active with two
+ranked sets. The official bot profile and history endpoints expose separate
+version identifiers and game counters; another public bot's profile contains
+126 versions, 42 with no games. No confirmed campaign-wide carryover rule.
+The remaining 98 sets would require approximately 6.2 per day until the stated
+2026-12-27 UTC deadline; the brief observed period cannot establish sustained
+scheduler throughput. No new official ranked set, activation, bounty submission
+or payment in this round. Source, test summaries and paired outcomes are in
+`experiments/round12/` and `results/round12/`.

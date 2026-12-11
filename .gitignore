@@ -13,3 +13,11 @@ experiments/round4/rules-s3.0.1.json
 # Local QuickJS profiling inputs and environment
 experiments/round11/quickjs-fixtures.jsonl
 experiments/round11/quickjs-venv/
+
+# Local native QuickJS build and generated observations
+__pycache__/
+experiments/round12/native-quickjs/
+experiments/round12/native-budget
+experiments/round12/native-fixtures.jsonl
+experiments/round12/native-*.csv
+experiments/round12/paired-results.json
