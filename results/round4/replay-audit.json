@@ -1,0 +1,159 @@
+[
+  {
+    "game": 1,
+    "verified": true,
+    "seed": 3558814307,
+    "side": 1,
+    "map": "city",
+    "result": {
+      "type": "result",
+      "winner": 0,
+      "reason": "eliminated",
+      "ticks": 2265,
+      "score": [
+        548,
+        19228
+      ]
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "score": 0,
+        "opponentScore": 0,
+        "alive": 4,
+        "hp": 440
+      },
+      {
+        "tick": 500,
+        "score": 1354,
+        "opponentScore": 0,
+        "alive": 4,
+        "hp": 440
+      },
+      {
+        "tick": 1000,
+        "score": 8354,
+        "opponentScore": 0,
+        "alive": 4,
+        "hp": 390
+      },
+      {
+        "tick": 1500,
+        "score": 15354,
+        "opponentScore": 0,
+        "alive": 4,
+        "hp": 206
+      },
+      {
+        "tick": 2000,
+        "score": 18814,
+        "opponentScore": 0,
+        "alive": 1,
+        "hp": 60
+      },
+      {
+        "tick": 2265,
+        "score": 19228,
+        "opponentScore": 548,
+        "alive": 0,
+        "hp": 0
+      }
+    ]
+  },
+  {
+    "game": 2,
+    "verified": true,
+    "seed": 3558814307,
+    "side": 0,
+    "map": "city",
+    "result": {
+      "type": "result",
+      "winner": 0,
+      "reason": "hill_locked",
+      "ticks": 4561,
+      "score": [
+        32004,
+        38
+      ]
+    },
+    "snapshots": [
+      {
+        "tick": 0,
+        "score": 0,
+        "opponentScore": 0,
+        "alive": 4,
+        "hp": 440
+      },
+      {
+        "tick": 500,
+        "score": 1350,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 414
+      },
+      {
+        "tick": 1000,
+        "score": 8350,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 406
+      },
+      {
+        "tick": 1500,
+        "score": 12734,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 373
+      },
+      {
+        "tick": 2000,
+        "score": 16638,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 340
+      },
+      {
+        "tick": 2500,
+        "score": 19638,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 340
+      },
+      {
+        "tick": 3000,
+        "score": 22638,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 340
+      },
+      {
+        "tick": 3500,
+        "score": 25638,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 340
+      },
+      {
+        "tick": 4000,
+        "score": 28638,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 340
+      },
+      {
+        "tick": 4500,
+        "score": 31638,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 340
+      },
+      {
+        "tick": 4561,
+        "score": 32004,
+        "opponentScore": 38,
+        "alive": 4,
+        "hp": 340
+      }
+    ]
+  }
+]

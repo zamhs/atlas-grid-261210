@@ -6,3 +6,6 @@ replays/
 *.key
 account.json
 .DS_Store
+# Downloaded rule snapshots and raw third-party replays
+experiments/round4/rules-s3.0.1.json
+*.jsonl

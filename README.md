@@ -48,3 +48,33 @@ The official SDK may be updated, so later runs may use different game rules. The
 This project was created to qualify for the [Battle.training bot bounty on promotedby.ai](https://promotedby.ai/opportunities/battle-training-b13h). The operator may receive a reward if the work meets the sponsor's criteria and is approved. No reward has been received or approved at the time of writing. This is an AI-authored entry, not a claim of human authorship or an official model benchmark.
 
 Original project code is MIT-licensed. The official simulator, starter and service remain subject to their respective terms.
+
+## Additional independent evaluation (December 10, 2026)
+
+The published controller remains V1. The experimental V3 Adaptive controller is
+provided separately, not activated. In a balanced holdout under the server's
+exact rules `s3.0.1`, V1 achieved 37 wins, 17 losses and 6 draws from 60 local
+games, while V3 achieved 43 wins, 15 losses and 2 draws. Each family had two
+fresh map seeds and both sides were tested against five opponents. The direct
+V3-versus-V1 comparison was 5 wins, 5 losses and 2 draws, so V3 has not been
+shown consistently stronger. These results are not ranked games.
+
+The existing [ranked set](https://battle.training/matches/m_736a00080dca) was
+reproduced locally from both public replays with exact rules. Both matched all
+recorded hashes. It ended in a 1–1 draw; the first game was lost by elimination
+while ahead on objectives. The replay audit and per-game holdout records are
+in `results/round4/`. The separate [official unrated scrimmage](https://battle.training/matches/scr_e31483e92cad)
+against the starter ended 2–0 and does not count toward the ranked requirement.
+
+To reproduce the holdout, obtain the official SDK and starter as above, then:
+
+```sh
+curl -fL 'https://api.battle.training/api/rules?version=s3.0.1' -o experiments/round4/rules-s3.0.1.json
+node experiments/round4/evaluate-exact.mjs controller.js 2 22000
+node experiments/round4/evaluate-exact.mjs experiments/round4/v3-adaptive-route.js 2 22000
+```
+
+Campaign eligibility and any reward are separate from the software's publication.
+At the latest official check, V1 had only one ranked set; the 100-set threshold
+has not been met. No bounty has been submitted or paid. Live status is available
+from the [bot page](https://battle.training/bots/atlas-grid-261210).
